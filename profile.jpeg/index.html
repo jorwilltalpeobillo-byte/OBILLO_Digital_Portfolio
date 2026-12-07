@@ -37,7 +37,7 @@
             position: relative;
         }
 
-        /* Tech Background Effects */
+        /* Tech Background Effects (Walang Grid Lines) */
         .tech-bg {
             position: absolute;
             top: 0;
@@ -50,17 +50,6 @@
                 radial-gradient(circle at 15% 20%, rgba(255, 183, 3, 0.08) 0%, transparent 40%),
                 radial-gradient(circle at 50% 60%, rgba(0, 210, 255, 0.08) 0%, transparent 45%),
                 linear-gradient(135deg, #071120 0%, #0b1d33 50%, #050c16 100%);
-        }
-
-        .tech-bg::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background-image: 
-                linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
-                linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
-            background-size: 40px 40px;
-            pointer-events: none;
         }
 
         /* Header / Navbar */
@@ -208,7 +197,7 @@
 
         .outer-ring {
             position: absolute;
-            inset: -12px;
+            inset: -14px;
             border-radius: 50%;
             border: 2px dashed rgba(0, 210, 255, 0.4);
             animation: rotateClockwise 25s linear infinite;
@@ -216,7 +205,7 @@
 
         .glowing-ring {
             position: absolute;
-            inset: -4px;
+            inset: -5px;
             border-radius: 50%;
             border: 4px solid var(--primary);
             box-shadow: 0 0 25px var(--primary-glow);
@@ -452,17 +441,16 @@
             <h1 class="name">JORWIL<br>OBILLO T.</h1>
             <h2 class="tagline">IT Student | Aspiring Professional</h2>
             <p class="description">
-                Welcome to my digital portfolio. Discover my background, education, skills, and experiences.
+                Welcome to my online portfolio. Explore my academic background, technical skills, and hands-on experiences in tech.
             </p>
             <a href="#about" class="btn-cta">Explore My Profile</a>
         </div>
 
         <div class="hero-image-container">
-            <div class="outer-ring"></div>
-            <div class="glowing-ring"></div>
             <div class="avatar-wrapper">
+                <div class="outer-ring"></div>
+                <div class="glowing-ring"></div>
                 <div class="avatar-img-box">
-                    <!-- Ang picture mo -->
                     <img src="profile.jpg" alt="Jorwil Obillo T.">
                 </div>
             </div>
@@ -473,7 +461,7 @@
     <section id="about">
         <h2 class="section-title">ABOUT ME</h2>
         <div class="about-text">
-            I am an Information Technology student passionate about technology, programming, and continuous learning. I enjoy developing solutions, exploring new technologies, and improving my technical and personal skills.
+            An Information Technology student passionate about UI/UX design and software development. Driven by curiosity and continuous learning, I enjoy turning ideas into clean, intuitive, and practical digital solutions.
         </div>
     </section>
 
@@ -506,7 +494,7 @@
         <div class="contact-container">
             <div class="contact-info">
                 <div class="contact-item">
-                    <strong>Email:</strong> <a href="mailto:jorwilobillot@gmail.com">jorwilobillot@gmail.com</a>
+                    <strong>Email:</strong> <a href="mailto:jorwilltalpeobillo@gmail.com">jorwilltalpeobillo@gmail.com</a>
                 </div>
                 <div class="contact-item">
                     <strong>Location:</strong> Rodriguez Rizal, Philippines
